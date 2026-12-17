@@ -1,0 +1,15 @@
+python3 -I mesh.py
+nodes 4 extreme rays 9 pairs tested 1539 uncorrected violations 260 valid mesh violations 0
+nodes 5 extreme rays 20 pairs tested 6000 uncorrected violations 544 valid mesh violations 0
+nodes 5 extreme rays 16 pairs tested 4800 uncorrected violations 456 valid mesh violations 0
+nodes 5 extreme rays 12 pairs tested 5220 uncorrected violations 325 valid mesh violations 0
+nodes 5 extreme rays 12 pairs tested 3600 uncorrected violations 327 invalid mesh violations 8
+python3 -I loads.py
+uncross / shorten 661 preserved, cost reduced; wrong loads rejected 661
+axial cuts 768 wrong orientations distinguished 756
+corner scale pairs 576
+ordered atom splits 378 reversals fail 378
+python3 -I example.py
+30 sites 46 edges, moments through degree 5; rejected 76 mutations; (A,B) = 79/288 5/9
+30 sites 46 edges, moments through degree 5; rejected 76 mutations; (A,B) = 79/288 5/9
+5 midpoint meshes independently checked
